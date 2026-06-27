@@ -1,0 +1,22 @@
+{
+  "name": "skills",
+  "version": "0.1.0",
+  "description": "Antoine's personal Codex skills for repo maintenance, shipping, and comment cleanup.",
+  "author": {
+    "name": "Antoine Dang"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Personal Skills",
+    "shortDescription": "Repository maintenance and shipping workflows.",
+    "longDescription": "Personal Codex skills for worktree cleanup, redundant-comment removal, and end-to-end project shipping workflows.",
+    "developerName": "Antoine Dang",
+    "category": "Productivity",
+    "capabilities": ["Write", "Shell"],
+    "defaultPrompt": [
+      "Remove redundant comments from this diff.",
+      "Clean up old worktrees.",
+      "Ship this change."
+    ]
+  }
+}

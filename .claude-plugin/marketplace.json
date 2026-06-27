@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "andang",
+  "description": "Antoine's personal skills marketplace",
+  "owner": {
+    "name": "Antoine Dang"
+  },
+  "plugins": [
+    {
+      "name": "skills",
+      "description": "Personal skills — worktree management, shipping, signin, comment cleanup",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

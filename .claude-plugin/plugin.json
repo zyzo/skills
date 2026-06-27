@@ -1,0 +1,8 @@
+{
+  "name": "skills",
+  "description": "Antoine's personal Claude Code skills — worktree management, shipping, signin, comment cleanup",
+  "version": "0.1.0",
+  "author": {
+    "name": "Antoine Dang"
+  }
+}
