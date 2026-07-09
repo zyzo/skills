@@ -95,6 +95,12 @@ Use the repo's existing preview path first: Storybook, dev server, static HTML,
 native app simulator, screenshots script, or browser automation. Keep captures
 tight and verify the file visually before continuing.
 
+If the UI normally runs inside a host app or native bridge, prefer the
+repository's existing browser mock or shim before skipping local verification.
+If browser dev is already an established repo workflow and the only blocker is a
+thin host-only navigation or bridge dependency, add the smallest local fallback
+needed to exercise the target flow, then verify against that.
+
 ```bash
 # Example only; prefer the repo's existing command.
 node scripts/screenshot.mjs --out /tmp/ship-it.png
@@ -125,12 +131,22 @@ Use the repository's preferred commit/push helper if one exists. Otherwise:
 If no host CLI is authenticated, push the branch and report the compare URL or
 the exact command the user can run.
 
+If a review request for the branch already exists and is still open, update that
+request rather than creating a duplicate. If only closed requests exist for the
+same branch name, do not assume they will follow the new push; create a new
+review request instead.
+
 ### 5. Attach evidence
 
 After the review request exists, attach or link any captured evidence using the
 repo's supported workflow: review description, PR/MR comment, uploaded artifact,
 or issue tracker attachment. If upload tooling is unavailable, include the local
 path and summarize what was verified.
+
+After a force-push or rebase, verify the remote branch ref first, then re-query
+the review request's head SHA and mergeability before reporting conflict status.
+Hosted forge APIs can lag briefly behind the pushed branch, so wait a short
+interval and retry once before concluding the request is still conflicted.
 
 ### 6. Report
 

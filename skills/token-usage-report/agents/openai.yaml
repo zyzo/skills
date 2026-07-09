@@ -1,0 +1,4 @@
+interface:
+  display_name: "Token Usage Report"
+  short_description: "Toggle real-telemetry usage footers"
+  default_prompt: "Use $token-usage-report to activate or deactivate real token usage footers for my Codex or Claude prompts."

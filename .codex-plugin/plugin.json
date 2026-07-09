@@ -1,22 +1,26 @@
 {
   "name": "skills",
-  "version": "0.1.0",
-  "description": "Antoine's personal Codex skills for repo maintenance, shipping, and comment cleanup.",
+  "version": "0.1.0+codex.20260709095616",
+  "description": "Antoine's personal Codex skills for repo maintenance, shipping, comment cleanup, and usage reporting.",
   "author": {
     "name": "Antoine Dang"
   },
   "skills": "./skills/",
   "interface": {
     "displayName": "Personal Skills",
-    "shortDescription": "Repository maintenance and shipping workflows.",
-    "longDescription": "Personal Codex skills for worktree cleanup, redundant-comment removal, and end-to-end project shipping workflows.",
+    "shortDescription": "Repository workflows and usage reporting.",
+    "longDescription": "Personal Codex skills for worktree cleanup, redundant-comment removal, end-to-end project shipping, and token usage reporting.",
     "developerName": "Antoine Dang",
     "category": "Productivity",
-    "capabilities": ["Write", "Shell"],
+    "capabilities": [
+      "Write",
+      "Shell"
+    ],
     "defaultPrompt": [
       "Remove redundant comments from this diff.",
       "Clean up old worktrees.",
-      "Ship this change."
+      "Ship this change.",
+      "Activate token usage footers for all Codex and Claude prompts."
     ]
   }
 }

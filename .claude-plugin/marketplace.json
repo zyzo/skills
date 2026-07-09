@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "skills",
-      "description": "Personal skills — worktree management, shipping, signin, comment cleanup",
+      "description": "Personal skills for worktree management, shipping, comment cleanup, and usage reporting.",
       "source": "./",
       "category": "productivity"
     }
